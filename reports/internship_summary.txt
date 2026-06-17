@@ -1,0 +1,24 @@
+
+DATA ANALYTICS INTERNSHIP SUMMARY
+
+Dataset Used:
+cleaned_walmart_sales.xlsx
+
+Task 1:
+Data Immersion & Wrangling
+
+Task 2:
+Exploratory Data Analysis & Business Intelligence
+
+Task 3:
+Deep-Dive Analysis & Interactive Dashboarding
+
+Task 4:
+Data Storytelling & Statistical Validation
+
+Task 5:
+Capstone Integration & Portfolio Finalization
+
+This internship provided end-to-end experience
+in data analytics, from data cleaning and
+exploration to dashboarding and storytelling.

@@ -1,0 +1,14 @@
+
+INTERNSHIP REFLECTION
+
+Throughout this internship I gained practical
+experience working on Walmart Sales data.
+
+I learned how to clean data, perform
+exploratory analysis, generate insights,
+build dashboards, validate findings
+statistically, and present business stories.
+
+The internship strengthened both technical
+and analytical skills while improving
+problem-solving abilities.

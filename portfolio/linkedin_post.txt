@@ -1,0 +1,36 @@
+
+Excited to share the completion of my
+Data Analytics Internship Portfolio.
+
+Dataset Used:
+cleaned_walmart_sales.xlsx
+
+Over the course of the internship, I worked on:
+
+• Data Wrangling
+• Exploratory Data Analysis
+• Business Intelligence
+• Interactive Dashboarding
+• Statistical Validation
+• Data Storytelling
+
+Portfolio Repositories:
+
+Task 1:
+YOUR_TASK1_REPO_LINK
+
+Task 2:
+YOUR_TASK2_REPO_LINK
+
+Task 3:
+YOUR_TASK3_REPO_LINK
+
+Task 4:
+YOUR_TASK4_REPO_LINK
+
+This experience strengthened my skills in
+Python, SQL, Data Visualization, Dashboarding,
+and Business Analytics.
+
+#DataAnalytics #Python #SQL
+#BusinessIntelligence #ApexPlanet

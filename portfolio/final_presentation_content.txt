@@ -1,0 +1,31 @@
+
+SLIDE 1
+Internship Overview
+
+SLIDE 2
+Task 1 - Data Wrangling
+
+SLIDE 3
+Task 2 - EDA & Business Intelligence
+
+SLIDE 4
+Task 3 - Interactive Dashboarding
+
+SLIDE 5
+Task 4 - Data Storytelling &
+Statistical Validation
+
+SLIDE 6
+Technical Skills Learned
+
+SLIDE 7
+Business Insights
+
+SLIDE 8
+Challenges & Learnings
+
+SLIDE 9
+Project Outcomes
+
+SLIDE 10
+Thank You

@@ -1,0 +1,25 @@
+
+TECHNICAL SKILLS
+
+Python
+Pandas
+NumPy
+Matplotlib
+Seaborn
+SQL
+SQLite
+Data Cleaning
+EDA
+Dashboarding
+Statistical Analysis
+Hypothesis Testing
+GitHub
+Streamlit
+
+BUSINESS SKILLS
+
+Data Storytelling
+Business Intelligence
+KPI Analysis
+Insight Generation
+Decision Making
